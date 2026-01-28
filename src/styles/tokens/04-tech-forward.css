@@ -1,0 +1,183 @@
+/**
+ * Tech Forward Design Tokens
+ * 科技前衛風格 - 設計代幣
+ *
+ * 設計理念: 科技感、漸層色彩、玻璃擬態效果
+ * 適用場景: FinTech 新創、數位銀行、創新金融
+ * 版本: 1.0
+ * 建立日期: 2026-01-28
+ */
+
+[data-theme='tech-forward'] {
+  /* ========== Colors - 色彩系統 ========== */
+
+  /* Primary Colors - 主色 */
+  --color-primary: #5B7FFF;
+  --color-gradient-start: #5B7FFF;
+  --color-gradient-end: #8B5FFF;
+  --gradient-primary: linear-gradient(135deg, #5B7FFF 0%, #8B5FFF 100%);
+
+  /* Secondary Colors - 輔助色 */
+  --color-secondary: #00D9FF;
+  --color-secondary-gradient-start: #00D9FF;
+  --color-secondary-gradient-end: #5B7FFF;
+  --gradient-secondary: linear-gradient(135deg, #00D9FF 0%, #5B7FFF 100%);
+
+  /* Background Colors - 背景色 */
+  --color-background: #F5F7FA;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F0F4F8;
+
+  /* Text Colors - 文字色 */
+  --color-text-primary: #1A1D2E;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+
+  /* Divider - 分隔線 */
+  --color-divider: #E5E7EB;
+
+  /* Semantic Colors - 語意色 */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+
+  /* Badge Colors - 標記色 */
+  --color-badge-bg: var(--gradient-primary);
+  --color-badge-text: #FFFFFF;
+
+  /* Glassmorphism - 玻璃擬態效果 */
+  --color-glass-bg: rgba(255, 255, 255, 0.8);
+  --color-glass-border: rgba(255, 255, 255, 0.4);
+  --color-glass-backdrop-blur: 10px;
+
+  /* Hover & Active States - 互動狀態 */
+  --color-hover: #F9FAFB;
+
+  /* ========== Typography - 排版系統 ========== */
+
+  /* Font Families - 字體家族 */
+  --font-family-primary: 'Inter', 'Noto Sans TC', -apple-system, 'Roboto', sans-serif;
+
+  /* Font Sizes - 字級 */
+  --font-size-title: 34px;
+  --font-size-heading: 16px;
+  --font-size-body: 14px;
+  --font-size-caption: 12px;
+  --font-size-tab: 15px;
+
+  /* Line Heights - 行高 */
+  --line-height-title: 41px;
+  --line-height-heading: 20px;
+  --line-height-body: 18px;
+  --line-height-caption: 16px;
+  --line-height-tab: 20px;
+
+  /* Font Weights - 字重 */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter Spacing - 字距 */
+  --letter-spacing-title: -0.5px;
+  --letter-spacing-normal: 0px;
+
+  /* ========== Spacing - 間距系統 ========== */
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+
+  /* ========== Border Radius - 圓角 ========== */
+
+  --radius-none: 0px;
+  --radius-xs: 1.5px;
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 22px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+  --radius-full: 50%;
+
+  /* ========== Shadows - 陰影 ========== */
+
+  /* FAB Shadow - 浮動按鈕陰影 */
+  --shadow-fab:
+    0px 4px 12px rgba(91, 127, 255, 0.3),
+    0px 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-fab-hover:
+    0px 6px 16px rgba(91, 127, 255, 0.4);
+
+  /* Card Shadow - 卡片陰影 */
+  --shadow-card: 0px 2px 8px rgba(0, 0, 0, 0.08);
+
+  /* Badge Shadow - 標記陰影 */
+  --shadow-badge: 0px 2px 4px rgba(91, 127, 255, 0.2);
+
+  /* ========== Component Specific - 元件特定 ========== */
+
+  /* Search Bar - 搜尋欄 */
+  --search-height: 44px;
+  --search-border-radius: var(--radius-lg);
+  --search-padding-x: 16px;
+  --search-icon-size: 20px;
+  --search-icon-color: var(--color-text-tertiary);
+
+  /* Tab - 標籤頁 */
+  --tab-height: 48px;
+  --tab-padding-x: 20px;
+  --tab-indicator-height: 3px;
+  --tab-indicator-radius: var(--radius-xs);
+  --tab-transition: 0.3s ease;
+
+  /* List Item - 列表項 */
+  --list-item-height: 76px;
+  --list-item-padding-x: 16px;
+  --list-item-padding-y: 12px;
+  --list-item-radius-hover: var(--radius-md);
+  --list-item-divider-offset: 72px;
+
+  /* Avatar - 頭像 */
+  --avatar-size-large: 48px;
+  --avatar-size-small: 32px;
+  --avatar-border-width: 2px;
+  --avatar-border-color: var(--color-divider);
+
+  /* FAB - 浮動按鈕 */
+  --fab-size: 56px;
+  --fab-position-right: 16px;
+  --fab-position-bottom: 16px;
+  --fab-icon-size: 24px;
+  --fab-scale-hover: 1.05;
+
+  /* Badge - 標記 */
+  --badge-height: 20px;
+  --badge-min-width: 20px;
+  --badge-padding-x: 6px;
+  --badge-border-radius: 10px;
+  --badge-font-size: var(--font-size-caption);
+
+  /* ========== Animations - 動畫 ========== */
+
+  --animation-duration-fast: 0.2s;
+  --animation-duration-normal: 0.3s;
+  --animation-easing-standard: ease;
+  --animation-easing-emphasized: cubic-bezier(0.4, 0.0, 0.2, 1);
+
+  /* ========== Z-Index - 層級 ========== */
+
+  --z-index-base: 0;
+  --z-index-elevated: 10;
+  --z-index-fab: 100;
+  --z-index-modal: 1000;
+}
+
+/* ========== Glassmorphism Effect - 玻璃擬態效果 ========== */
+.glass-effect {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(var(--color-glass-backdrop-blur));
+  -webkit-backdrop-filter: blur(var(--color-glass-backdrop-blur));
+  border: 1px solid var(--color-glass-border);
+}

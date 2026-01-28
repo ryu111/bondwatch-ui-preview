@@ -1,0 +1,105 @@
+/**
+ * Design Tokens Index
+ * 設計標記匯出檔案
+ *
+ * 使用方式：
+ * 1. 在專案中匯入特定風格：
+ *    @import './tokens/01-classic-professional.css';
+ *
+ * 2. 或使用 data attribute 動態切換：
+ *    <html data-theme="classic-professional">
+ *
+ * 3. 在 JavaScript 中切換主題：
+ *    document.documentElement.setAttribute('data-theme', 'modern-minimalist');
+ *
+ * @version 1.0
+ * @created 2026-01-28
+ */
+
+/* 預設主題：Classic Professional */
+@import './01-classic-professional.css';
+
+/* 主題切換 - Modern Minimalist */
+@import './02-modern-minimalist.css';
+
+/* 主題切換 - Financial Elite */
+@import './03-financial-elite.css';
+
+/* 主題切換 - Tech Forward */
+@import './04-tech-forward.css';
+
+/* 主題切換 - Soft Professional */
+@import './05-soft-professional.css';
+
+/* 主題切換 - Dark Mode Premium */
+@import './06-dark-mode-premium.css';
+
+/* 主題切換 - Corporate Clean */
+@import './07-corporate-clean.css';
+
+/* 主題切換 - Elegant Contrast */
+@import './08-elegant-contrast.css';
+
+/* 主題切換 - Nordic Simplicity */
+@import './09-nordic-simplicity.css';
+
+/* 主題切換 - Securities Pro */
+@import './10-securities-pro.css';
+
+/* ========== 全域重置 ========== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-family-primary);
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  line-height: 1.5;
+}
+
+/* ========== 工具類別 ========== */
+
+.text-primary {
+  color: var(--color-text-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+.bg-surface {
+  background-color: var(--color-surface);
+}
+
+.bg-background {
+  background-color: var(--color-background);
+}
+
+/* 間距工具 */
+.spacing-xs { margin: var(--spacing-xs); }
+.spacing-sm { margin: var(--spacing-sm); }
+.spacing-md { margin: var(--spacing-md); }
+.spacing-lg { margin: var(--spacing-lg); }
+.spacing-xl { margin: var(--spacing-xl); }
+
+/* 圓角工具 */
+.radius-sm { border-radius: var(--radius-sm); }
+.radius-md { border-radius: var(--radius-md); }
+.radius-lg { border-radius: var(--radius-lg); }
+.radius-full { border-radius: var(--radius-full); }

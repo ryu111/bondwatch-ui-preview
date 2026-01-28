@@ -1,0 +1,196 @@
+/**
+ * Design Tokens - Financial Elite Style
+ * 金融精英風格：深色底配金色點綴，奢華精緻的高端形象
+ *
+ * @version 1.0
+ * @created 2026-01-28
+ */
+
+[data-theme='financial-elite'] {
+  /* ========== Colors ========== */
+
+  /* Primary Colors */
+  --color-primary: #D4AF37;
+  --color-secondary: #B8860B;
+
+  /* Background Colors */
+  --color-background: #1C1C1E;
+  --color-surface: #2C2C2E;
+
+  /* Text Colors */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(235, 235, 245, 0.6);
+  --color-text-tertiary: rgba(235, 235, 245, 0.4);
+
+  /* UI Colors */
+  --color-divider: #3A3A3C;
+  --color-error: #FF453A;
+  --color-success: #32D74B;
+  --color-warning: #FFD60A;
+
+  /* Badge Colors */
+  --color-badge: #D4AF37;
+  --color-badge-text: #1C1C1E;
+
+  /* Gold Tints (for borders and accents) */
+  --color-gold-10: rgba(212, 175, 55, 0.1);
+  --color-gold-20: rgba(212, 175, 55, 0.2);
+  --color-gold-30: rgba(212, 175, 55, 0.3);
+  --color-gold-40: rgba(212, 175, 55, 0.4);
+  --color-gold-50: rgba(212, 175, 55, 0.5);
+  --color-gold-60: rgba(212, 175, 55, 0.6);
+  --color-gold-80: rgba(212, 175, 55, 0.8);
+
+
+  /* ========== Typography ========== */
+
+  /* Font Families */
+  --font-family-primary: 'SF Pro Display', 'PingFang TC', 'PingFang SC', -apple-system, BlinkMacSystemFont, 'Roboto', 'Noto Sans TC', 'Noto Sans SC', sans-serif;
+  --font-family-luxury: 'Playfair Display', 'SF Pro Display', serif;
+
+  /* Font Sizes */
+  --font-size-title: 26px;
+  --font-size-tab: 15px;
+  --font-size-contact-name: 17px;
+  --font-size-preview: 15px;
+  --font-size-timestamp: 13px;
+  --font-size-badge: 12px;
+  --font-size-search: 16px;
+
+  /* Line Heights */
+  --line-height-title: 32px;
+  --line-height-tab: 24px;
+  --line-height-contact-name: 24px;
+  --line-height-preview: 22px;
+  --line-height-timestamp: 18px;
+  --line-height-badge: 16px;
+  --line-height-search: 24px;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter Spacing */
+  --letter-spacing-tab: 0.5px;
+  --letter-spacing-title: 0.3px;
+  --letter-spacing-default: 0px;
+
+
+  /* ========== Spacing ========== */
+
+  --spacing-xs: 4px;
+  --spacing-sm: 6px;
+  --spacing-md: 14px;
+  --spacing-lg: 20px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+
+  /* ========== Border Radius ========== */
+
+  --radius-sm: 4px;
+  --radius-md: 11px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 22px;
+  --radius-full: 9999px;
+
+
+  /* ========== Shadows ========== */
+
+  --shadow-search-focus: 0 2px 4px rgba(212, 175, 55, 0.2);
+  --shadow-fab: 0 4px 12px rgba(212, 175, 55, 0.5);
+  --shadow-badge-glow: 0 0 4px rgba(212, 175, 55, 0.4);
+
+
+  /* ========== Gradients ========== */
+
+  --gradient-gold: linear-gradient(180deg, #D4AF37 0%, #B8860B 100%);
+
+
+  /* ========== Component Specific ========== */
+
+  /* Search Bar */
+  --search-bar-height: 48px;
+  --search-bar-radius: 12px;
+  --search-bar-padding-x: 16px;
+  --search-bar-padding-y: 12px;
+  --search-bar-border-width: 1px;
+  --search-bar-border-color: rgba(212, 175, 55, 0.3);
+  --search-bar-focus-border-color: rgba(212, 175, 55, 0.6);
+  --search-bar-bg: #2C2C2E;
+
+  /* Tab */
+  --tab-height: 52px;
+  --tab-indicator-height: 2px;
+  --tab-indicator-radius: 1px;
+  --tab-indicator-color: #D4AF37;
+  --tab-inactive-color: rgba(235, 235, 245, 0.5);
+  --tab-active-color: #D4AF37;
+  --tab-pressed-bg: rgba(212, 175, 55, 0.1);
+
+  /* List Item */
+  --list-item-height: 84px;
+  --list-item-padding-x: 20px;
+  --list-item-padding-y: 14px;
+  --list-item-divider-offset: 76px;
+  --list-item-divider-width: 0.5px;
+  --list-item-pressed-bg: rgba(212, 175, 55, 0.08);
+  --list-item-pinned-bg: rgba(212, 175, 55, 0.05);
+
+  /* Avatar */
+  --avatar-size: 52px;
+  --avatar-border-width: 1px;
+  --avatar-border-color: rgba(212, 175, 55, 0.3);
+  --avatar-spacing: 14px;
+
+  /* Badge */
+  --badge-min-width: 22px;
+  --badge-height: 22px;
+  --badge-radius: 11px;
+  --badge-padding-x: 7px;
+
+  /* FAB (Floating Action Button) */
+  --fab-size: 60px;
+  --fab-icon-size: 28px;
+  --fab-icon-stroke: 2.5px;
+  --fab-position-right: 20px;
+  --fab-position-bottom: 20px;
+  --fab-pressed-bg: #B8860B;
+
+  /* Navigation Bar */
+  --nav-height: 60px;
+  --nav-avatar-size: 44px;
+  --nav-icon-size: 26px;
+  --nav-icon-stroke: 2px;
+  --nav-avatar-spacing: 14px;
+  --nav-divider-width: 0.5px;
+  --nav-divider-color: rgba(212, 175, 55, 0.2);
+
+  /* Status Icons */
+  --icon-pin-size: 16px;
+  --icon-mute-size: 16px;
+  --icon-pin-color: #D4AF37;
+  --icon-mute-color: rgba(235, 235, 245, 0.5);
+
+
+  /* ========== Animations ========== */
+
+  --transition-fast: 100ms;
+  --transition-normal: 150ms;
+  --transition-slow: 250ms;
+  --easing-standard: cubic-bezier(0.4, 0.0, 0.2, 1);
+  --easing-ease-out: cubic-bezier(0.0, 0, 0.2, 1);
+
+
+  /* ========== Z-Index Layers ========== */
+
+  --z-index-base: 0;
+  --z-index-dropdown: 1000;
+  --z-index-modal: 2000;
+  --z-index-fab: 100;
+  --z-index-nav: 50;
+}

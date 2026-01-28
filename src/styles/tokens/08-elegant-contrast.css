@@ -1,0 +1,164 @@
+/**
+ * Design Tokens - Elegant Contrast (優雅對比)
+ * 層次分明、強調重點的高對比設計
+ */
+
+[data-theme='elegant-contrast'] {
+  /* ==================== Colors ==================== */
+
+  /* Primary Colors */
+  --color-primary: #000000;
+  --color-accent: #FF6B6B;
+  --color-accent-dark: #E63946;
+  --color-secondary: #6C757D;
+
+  /* Background Colors */
+  --color-background: #FFFFFF;
+  --color-surface: #F8F9FA;
+  --color-surface-dark: #212529;
+
+  /* Text Colors */
+  --color-text-primary: #000000;
+  --color-text-secondary: #6C757D;
+  --color-text-tertiary: #ADB5BD;
+  --color-text-inverse: #FFFFFF;
+
+  /* Border & Divider */
+  --color-divider: #DEE2E6;
+  --color-divider-strong: #CED4DA;
+  --color-border: #000000;
+
+  /* Status Colors */
+  --color-error: #DC3545;
+  --color-success: #28A745;
+  --color-warning: #FFC107;
+
+  /* Interactive States */
+  --color-badge: #FF6B6B;
+  --color-badge-text: #FFFFFF;
+  --color-hover: #F8F9FA;
+  --color-active: #E9ECEF;
+  --color-shadow: rgba(0, 0, 0, 0.15);
+
+  /* ==================== Typography ==================== */
+
+  /* Font Family */
+  --font-family: "Inter", -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+  --font-family-ios: "Inter", "SF Pro", "PingFang TC", sans-serif;
+  --font-family-android: "Inter", "Roboto", "Noto Sans CJK TC", sans-serif;
+
+  /* Font Sizes */
+  --font-size-title: 32px;
+  --font-size-tab: 16px;
+  --font-size-name: 16px;
+  --font-size-message: 14px;
+  --font-size-time: 12px;
+  --font-size-badge: 11px;
+  --font-size-search-placeholder: 15px;
+
+  /* Line Heights */
+  --line-height-title: 40px;
+  --line-height-tab: 24px;
+  --line-height-name: 24px;
+  --line-height-message: 20px;
+  --line-height-time: 16px;
+  --line-height-badge: 16px;
+  --line-height-search: 20px;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter Spacing */
+  --letter-spacing-title: -1px;
+  --letter-spacing-tab: 0.5px;
+  --letter-spacing-normal: 0px;
+  --letter-spacing-time: 0.3px;
+  --letter-spacing-badge: 0.5px;
+
+  /* ==================== Spacing ==================== */
+
+  /* Base Unit: 8px */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-s: 12px;
+  --space-m: 16px;
+  --space-l: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+
+  /* Component Spacing */
+  --spacing-list-item-horizontal: 20px;
+  --spacing-list-item-vertical: 16px;
+  --spacing-avatar-text: 16px;
+  --spacing-name-preview: 4px;
+  --spacing-tab: 24px;
+  --spacing-page-margin: 20px;
+  --spacing-search-list: 16px;
+
+  /* ==================== Border Radius ==================== */
+
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --radius-full: 50%;
+
+  /* ==================== Shadows ==================== */
+
+  --shadow-normal: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --shadow-strong: 0 4px 12px rgba(0, 0, 0, 0.25);
+  --shadow-search-focus: 0 0 0 3px rgba(255, 107, 107, 0.2);
+
+  /* ==================== Border Width ==================== */
+
+  --border-width-thin: 1px;
+  --border-width-normal: 2px;
+  --border-width-thick: 3px;
+
+  /* ==================== Component Sizes ==================== */
+
+  /* Search Bar */
+  --search-height: 48px;
+  --search-padding-horizontal: 16px;
+  --search-padding-vertical: 12px;
+  --search-icon-size: 20px;
+  --search-border-width: 2px;
+
+  /* Tab */
+  --tab-height: 56px;
+  --tab-padding-horizontal: 24px;
+  --tab-min-width: 120px;
+  --tab-indicator-height: 3px;
+  --tab-border-width: 2px;
+
+  /* List Item */
+  --list-item-height: 80px;
+  --avatar-size: 56px;
+  --avatar-border-width: 2px;
+  --list-item-border-left-width: 4px;
+
+  /* Badge */
+  --badge-min-size: 24px;
+  --badge-padding-horizontal: 8px;
+  --badge-radius: 12px;
+  --badge-border-width: 2px;
+
+  /* FAB */
+  --fab-size: 64px;
+  --fab-icon-size: 28px;
+  --fab-icon-stroke-width: 3px;
+  --fab-border-width: 3px;
+  --fab-margin-right: 24px;
+  --fab-margin-bottom: 24px;
+
+  /* ==================== Animation ==================== */
+
+  --animation-duration-fast: 150ms;
+  --animation-duration-normal: 200ms;
+  --animation-duration-slow: 250ms;
+  --animation-duration-tab-indicator: 300ms;
+  --animation-duration-badge: 250ms;
+  --animation-easing: ease-out;
+  --animation-easing-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}

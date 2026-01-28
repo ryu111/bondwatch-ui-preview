@@ -1,0 +1,198 @@
+/**
+ * Design Tokens - Securities Pro (證券專業)
+ * 數據導向、高效、資訊密集的證券交易風格
+ */
+
+[data-theme='securities-pro'] {
+  /* ==================== Colors ==================== */
+
+  /* Primary Colors */
+  --color-primary: #00B8D4;
+  --color-primary-dark: #0097A7;
+  --color-secondary: #FFB300;
+
+  /* Background Colors */
+  --color-background: #0D1117;
+  --color-surface: #161B22;
+  --color-surface-light: #21262D;
+  --color-surface-elevated: #2D333B;
+
+  /* Text Colors */
+  --color-text-primary: #E6EDF3;
+  --color-text-secondary: #8B949E;
+  --color-text-tertiary: #636C76;
+  --color-text-muted: #484F58;
+
+  /* Border & Divider */
+  --color-divider: #30363D;
+  --color-border: #3D444D;
+
+  /* Status Colors */
+  --color-error: #F85149;
+  --color-success: #26A69A;
+  --color-warning: #FFB300;
+  --color-info: #58A6FF;
+
+  /* Stock Colors (International Convention: Green Up, Red Down) */
+  --color-stock-up: #26A69A;
+  --color-stock-down: #EF5350;
+  --color-stock-neutral: #8B949E;
+
+  /* Stock Colors (Asian Markets Alternative: Red Up, Green Down) */
+  --color-stock-up-asia: #EF5350;
+  --color-stock-down-asia: #26A69A;
+  --color-stock-neutral-asia: #8B949E;
+
+  /* Alert Colors */
+  --color-alert-red: #FF4444;
+  --color-alert-green: #00E676;
+
+  /* Interactive States */
+  --color-badge: #EF5350;
+  --color-badge-vip: #FFB300;
+  --color-badge-text: #0D1117;
+  --color-hover: #21262D;
+  --color-active: #2D333B;
+  --color-link: #58A6FF;
+
+  /* Chart Colors */
+  --color-chart-line: #00B8D4;
+  --color-grid-line: #30363D;
+
+  /* ==================== Typography ==================== */
+
+  /* Font Family */
+  --font-family-mono: "Roboto Mono", "SF Mono", Consolas, Monaco, monospace;
+  --font-family-sans: "Inter", -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+  --font-family-ios-mono: "SF Mono", "PingFang TC", monospace;
+  --font-family-ios-sans: "SF Pro", "PingFang TC", sans-serif;
+  --font-family-android-mono: "Roboto Mono", "Noto Sans Mono CJK TC", monospace;
+  --font-family-android-sans: "Roboto", "Noto Sans CJK TC", sans-serif;
+
+  /* Font Sizes */
+  --font-size-title: 24px;
+  --font-size-tab: 14px;
+  --font-size-name: 15px;
+  --font-size-message: 13px;
+  --font-size-time: 11px;
+  --font-size-badge: 11px;
+  --font-size-status-label: 12px;
+  --font-size-search: 14px;
+
+  /* Line Heights */
+  --line-height-title: 32px;
+  --line-height-tab: 20px;
+  --line-height-name: 20px;
+  --line-height-message: 18px;
+  --line-height-time: 16px;
+  --line-height-badge: 16px;
+  --line-height-status: 16px;
+  --line-height-search: 20px;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter Spacing */
+  --letter-spacing-tab: 0.5px;
+  --letter-spacing-time: 0.3px;
+  --letter-spacing-status: 0.2px;
+  --letter-spacing-normal: 0px;
+
+  /* ==================== Spacing (Compact) ==================== */
+
+  /* Base Unit: 4px */
+  --space-xxs: 4px;
+  --space-xs: 6px;
+  --space-s: 8px;
+  --space-m: 12px;
+  --space-l: 16px;
+  --space-xl: 20px;
+  --space-xxl: 24px;
+
+  /* Component Spacing */
+  --spacing-list-item-horizontal: 12px;
+  --spacing-list-item-vertical: 8px;
+  --spacing-avatar-text: 10px;
+  --spacing-name-preview: 2px;
+  --spacing-tab: 16px;
+  --spacing-page-margin: 12px;
+  --spacing-search-list: 8px;
+
+  /* ==================== Border Radius ==================== */
+
+  --radius-small: 3px;
+  --radius-medium: 4px;
+  --radius-full: 50%;
+
+  /* ==================== Shadows ==================== */
+
+  --shadow-fab: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-search-focus: 0 0 0 1px rgba(0, 184, 212, 0.4);
+
+  /* ==================== Component Sizes ==================== */
+
+  /* Search Bar */
+  --search-height: 36px;
+  --search-padding-horizontal: 12px;
+  --search-padding-vertical: 8px;
+  --search-icon-size: 16px;
+  --search-border-width: 1px;
+
+  /* Tab */
+  --tab-height: 40px;
+  --tab-padding-horizontal: 16px;
+  --tab-min-width: 80px;
+  --tab-indicator-height: 2px;
+  --tab-border-width: 1px;
+
+  /* List Item */
+  --list-item-height: 64px;
+  --avatar-size: 42px;
+  --avatar-border-width: 1px;
+  --list-item-border-left-width: 2px;
+  --list-item-border-left-unread-width: 3px;
+
+  /* Badge */
+  --badge-min-size: 18px;
+  --badge-padding-horizontal: 5px;
+  --badge-radius: 3px;
+  --badge-border-width: 1px;
+
+  /* Status Label */
+  --status-label-padding-horizontal: 6px;
+  --status-label-padding-vertical: 2px;
+  --status-label-radius: 3px;
+
+  /* FAB */
+  --fab-size: 48px;
+  --fab-icon-size: 20px;
+  --fab-icon-stroke-width: 2px;
+  --fab-border-width: 1px;
+  --fab-margin-right: 16px;
+  --fab-margin-bottom: 16px;
+
+  /* VIP Indicator */
+  --vip-star-size: 14px;
+  --vip-star-radius: 3px;
+
+  /* Info Column */
+  --info-column-width: 60px;
+
+  /* ==================== Animation (Fast) ==================== */
+
+  --animation-duration-instant: 50ms;
+  --animation-duration-fast: 100ms;
+  --animation-duration-normal: 150ms;
+  --animation-duration-blink: 500ms;
+  --animation-easing: linear;
+  --animation-easing-ease-out: ease-out;
+
+  /* ==================== Opacity ==================== */
+
+  --opacity-status-background: 0.15;
+  --opacity-ripple: 0.15;
+  --opacity-disabled: 0.5;
+}

@@ -1,0 +1,169 @@
+/**
+ * Design Tokens - Nordic Simplicity (北歐簡約)
+ * 自然、舒適、淺色調的北歐設計美學
+ */
+
+[data-theme='nordic-simplicity'] {
+  /* ==================== Colors ==================== */
+
+  /* Primary Colors */
+  --color-primary: #7B9E89;
+  --color-primary-light: #A4C3B2;
+  --color-primary-dark: #5A7A67;
+  --color-secondary: #D4A574;
+  --color-tertiary: #6B8E9D;
+
+  /* Background Colors */
+  --color-background: #F5F3F0;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #FAF8F5;
+
+  /* Text Colors */
+  --color-text-primary: #3D3D3D;
+  --color-text-secondary: #7A7A7A;
+  --color-text-tertiary: #A8A8A8;
+  --color-text-muted: #C2C2C2;
+
+  /* Border & Divider */
+  --color-divider: #E8E5E1;
+  --color-border: #D8D5D1;
+
+  /* Status Colors */
+  --color-error: #C76A6A;
+  --color-success: #7B9E89;
+  --color-warning: #D4A574;
+  --color-info: #6B8E9D;
+
+  /* Interactive States */
+  --color-badge: #C76A6A;
+  --color-badge-text: #FFFFFF;
+  --color-hover: #FAF8F5;
+  --color-active: #F0EDE8;
+  --color-shadow: rgba(61, 61, 61, 0.08);
+
+  /* Natural Color Extensions (Optional) */
+  --color-wood-light: #E8DCC8;
+  --color-wood-medium: #C9B79C;
+  --color-stone: #B8AFA4;
+  --color-clay: #A3917A;
+
+  /* ==================== Typography ==================== */
+
+  /* Font Family */
+  --font-family: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+  --font-family-ios: "Nunito Sans", "SF Pro Rounded", "PingFang TC", sans-serif;
+  --font-family-android: "Nunito Sans", "Roboto", "Noto Sans CJK TC", sans-serif;
+
+  /* Font Sizes */
+  --font-size-title: 26px;
+  --font-size-tab: 15px;
+  --font-size-name: 16px;
+  --font-size-message: 14px;
+  --font-size-time: 13px;
+  --font-size-badge: 11px;
+  --font-size-search-placeholder: 15px;
+
+  /* Line Heights */
+  --line-height-title: 36px;
+  --line-height-tab: 24px;
+  --line-height-name: 24px;
+  --line-height-message: 22px;
+  --line-height-time: 18px;
+  --line-height-badge: 16px;
+  --line-height-search: 22px;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+
+  /* Letter Spacing */
+  --letter-spacing-tab: 0.2px;
+  --letter-spacing-time: 0.1px;
+  --letter-spacing-badge: 0.2px;
+  --letter-spacing-normal: 0px;
+
+  /* ==================== Spacing ==================== */
+
+  /* Base Unit: 4px */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-s: 12px;
+  --space-m: 16px;
+  --space-l: 20px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+
+  /* Component Spacing */
+  --spacing-list-item-horizontal: 16px;
+  --spacing-list-item-vertical: 12px;
+  --spacing-list-item-gap: 8px;
+  --spacing-avatar-text: 14px;
+  --spacing-name-preview: 4px;
+  --spacing-tab: 8px;
+  --spacing-page-margin: 16px;
+  --spacing-search-list: 16px;
+
+  /* ==================== Border Radius ==================== */
+
+  --radius-small: 12px;
+  --radius-medium: 16px;
+  --radius-large: 24px;
+  --radius-full: 50%;
+
+  /* ==================== Shadows ==================== */
+
+  --shadow-soft: 0 1px 4px rgba(61, 61, 61, 0.06);
+  --shadow-normal: 0 2px 8px rgba(61, 61, 61, 0.08);
+  --shadow-strong: 0 4px 12px rgba(123, 158, 137, 0.3);
+  --shadow-avatar: 0 1px 3px rgba(61, 61, 61, 0.1);
+  --shadow-badge: 0 1px 3px rgba(199, 106, 106, 0.25);
+
+  /* ==================== Component Sizes ==================== */
+
+  /* Search Bar */
+  --search-height: 44px;
+  --search-padding-horizontal: 20px;
+  --search-padding-vertical: 10px;
+  --search-icon-size: 18px;
+  --search-radius: 24px;
+
+  /* Tab */
+  --tab-height: 52px;
+  --tab-padding-horizontal: 20px;
+  --tab-padding-vertical: 12px;
+  --tab-min-width: 100px;
+  --tab-radius: 16px;
+
+  /* List Item */
+  --list-item-height: 76px;
+  --list-item-radius: 16px;
+  --avatar-size: 52px;
+
+  /* Badge */
+  --badge-min-size: 22px;
+  --badge-padding-horizontal: 7px;
+  --badge-radius: 11px;
+
+  /* FAB */
+  --fab-size: 60px;
+  --fab-icon-size: 26px;
+  --fab-icon-stroke-width: 2px;
+  --fab-margin-right: 20px;
+  --fab-margin-bottom: 20px;
+
+  /* ==================== Gradients ==================== */
+
+  --gradient-avatar: linear-gradient(135deg, #F0EDE8, #E8E5E1);
+  --gradient-group: linear-gradient(135deg, #A4C3B2, #7B9E89);
+  --gradient-channel: linear-gradient(135deg, #6B8E9D, #A4C3B2);
+  --gradient-bot: linear-gradient(135deg, #D4A574, #C9B79C);
+
+  /* ==================== Animation ==================== */
+
+  --animation-duration-fast: 150ms;
+  --animation-duration-normal: 200ms;
+  --animation-duration-slow: 250ms;
+  --animation-duration-tab: 250ms;
+  --animation-easing: ease-out;
+  --animation-easing-cubic: cubic-bezier(0.4, 0, 0.2, 1);
+}

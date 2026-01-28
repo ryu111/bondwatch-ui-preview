@@ -1,0 +1,138 @@
+/**
+ * Design Tokens - Corporate Clean (企業清爽)
+ * 整齊、系統化、標準化的大型企業風格
+ */
+
+[data-theme='corporate-clean'] {
+  /* ==================== Colors ==================== */
+
+  /* Primary Colors */
+  --color-primary: #0052CC;
+  --color-primary-hover: #0747A6;
+  --color-secondary: #5E6C84;
+
+  /* Background Colors */
+  --color-background: #F4F5F7;
+  --color-surface: #FFFFFF;
+
+  /* Text Colors */
+  --color-text-primary: #172B4D;
+  --color-text-secondary: #5E6C84;
+  --color-text-tertiary: #8993A4;
+
+  /* Border & Divider */
+  --color-divider: #DFE1E6;
+  --color-border: #C1C7D0;
+
+  /* Status Colors */
+  --color-error: #DE350B;
+  --color-success: #00875A;
+  --color-warning: #FF8B00;
+
+  /* Interactive States */
+  --color-badge: #0052CC;
+  --color-badge-text: #FFFFFF;
+  --color-hover-background: #F4F5F7;
+  --color-active-background: #DEEBFF;
+
+  /* ==================== Typography ==================== */
+
+  /* Font Family */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+  --font-family-ios: "SF Pro Text", "SF Pro Display", "PingFang TC", sans-serif;
+  --font-family-android: "Roboto", "Noto Sans CJK TC", sans-serif;
+
+  /* Font Sizes */
+  --font-size-title: 28px;
+  --font-size-tab: 16px;
+  --font-size-name: 16px;
+  --font-size-message: 14px;
+  --font-size-time: 12px;
+  --font-size-badge: 12px;
+  --font-size-search-placeholder: 15px;
+
+  /* Line Heights */
+  --line-height-title: 36px;
+  --line-height-tab: 24px;
+  --line-height-name: 24px;
+  --line-height-message: 20px;
+  --line-height-time: 16px;
+  --line-height-badge: 16px;
+  --line-height-search: 20px;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter Spacing */
+  --letter-spacing-title: -0.5px;
+  --letter-spacing-normal: 0px;
+
+  /* ==================== Spacing ==================== */
+
+  /* Base Unit: 4px */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-s: 12px;
+  --space-m: 16px;
+  --space-l: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+
+  /* Component Spacing */
+  --spacing-list-item-horizontal: 16px;
+  --spacing-list-item-vertical: 12px;
+  --spacing-avatar-text: 12px;
+  --spacing-name-preview: 4px;
+  --spacing-tab: 16px;
+  --spacing-page-margin: 16px;
+
+  /* ==================== Border Radius ==================== */
+
+  --radius-small: 4px;
+  --radius-medium: 8px;
+  --radius-full: 50%;
+
+  /* ==================== Shadows ==================== */
+
+  --shadow-search-focus: 0 0 0 2px rgba(0, 82, 204, 0.2);
+  --shadow-fab: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  /* ==================== Component Sizes ==================== */
+
+  /* Search Bar */
+  --search-height: 40px;
+  --search-padding-horizontal: 12px;
+  --search-padding-vertical: 10px;
+  --search-icon-size: 18px;
+
+  /* Tab */
+  --tab-height: 48px;
+  --tab-padding-horizontal: 16px;
+  --tab-indicator-height: 2px;
+
+  /* List Item */
+  --list-item-height: 72px;
+  --avatar-size: 48px;
+  --avatar-border-width: 1px;
+
+  /* Badge */
+  --badge-min-size: 20px;
+  --badge-padding-horizontal: 6px;
+  --badge-radius: 10px;
+
+  /* FAB */
+  --fab-size: 56px;
+  --fab-icon-size: 24px;
+  --fab-margin-right: 16px;
+  --fab-margin-bottom-ios: 16px;
+  --fab-margin-bottom-android: 24px;
+
+  /* ==================== Animation ==================== */
+
+  --animation-duration-fast: 100ms;
+  --animation-duration-normal: 150ms;
+  --animation-duration-slow: 200ms;
+  --animation-easing: ease-in-out;
+}

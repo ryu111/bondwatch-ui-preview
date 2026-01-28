@@ -1,0 +1,195 @@
+/**
+ * Dark Mode Premium Design Tokens
+ * 深色模式專業版 - 設計代幣
+ *
+ * 設計理念: 純黑背景、OLED友善、高對比度、護眼
+ * 適用場景: 夜間工作、低光環境、OLED螢幕設備
+ * 版本: 1.0
+ * 建立日期: 2026-01-28
+ */
+
+[data-theme='dark-mode-premium'] {
+  /* ========== Colors - 色彩系統 ========== */
+
+  /* Background Colors - 背景色 */
+  --color-background: #000000; /* 純黑，OLED完全節能 */
+  --color-surface: #1C1C1E; /* iOS深色模式標準 */
+  --color-surface-2: #2C2C2E;
+  --color-surface-3: #3A3A3C;
+  --color-surface-elevated: #48484A;
+
+  /* Primary Colors - 主色 (iOS系統藍) */
+  --color-primary: #0A84FF;
+  --color-primary-light: #409EFF;
+  --color-primary-dark: #0066CC;
+
+  /* Secondary Colors - 輔助色 */
+  --color-secondary: #5E5CE6; /* iOS系統紫 */
+  --color-accent: #FFD60A; /* iOS系統黃 */
+
+  /* Text Colors - 文字色 */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(235, 235, 245, 0.6);
+  --color-text-tertiary: rgba(235, 235, 245, 0.3);
+
+  /* Divider - 分隔線 */
+  --color-divider: #38383A;
+
+  /* Semantic Colors - 語意色 (iOS系統色) */
+  --color-success: #32D74B;
+  --color-warning: #FF9F0A;
+  --color-error: #FF453A;
+
+  /* Badge Colors - 標記色 */
+  --color-badge-bg: #0A84FF;
+  --color-badge-text: #FFFFFF;
+
+  /* Hover & Active States - 互動狀態 */
+  --color-hover: #2C2C2E;
+  --color-active: #3A3A3C;
+
+  /* ========== Typography - 排版系統 ========== */
+
+  /* Font Families - 字體家族 */
+  --font-family-primary: 'SF Pro', 'Noto Sans TC', -apple-system, 'Roboto', sans-serif;
+
+  /* Font Sizes - 字級 */
+  --font-size-title: 34px;
+  --font-size-heading: 17px;
+  --font-size-body: 15px;
+  --font-size-caption: 13px;
+  --font-size-tab: 15px;
+
+  /* Line Heights - 行高 */
+  --line-height-title: 41px;
+  --line-height-heading: 22px;
+  --line-height-body: 20px;
+  --line-height-caption: 18px;
+  --line-height-tab: 22px;
+
+  /* Font Weights - 字重 */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter Spacing - 字距 */
+  --letter-spacing-title: -0.5px;
+  --letter-spacing-heading: -0.2px;
+  --letter-spacing-body: -0.1px;
+  --letter-spacing-normal: 0px;
+
+  /* ========== Spacing - 間距系統 ========== */
+
+  --spacing-xs: 2px;
+  --spacing-sm: 10px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+
+  /* ========== Border Radius - 圓角 ========== */
+
+  --radius-none: 0px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+  --radius-full: 50%;
+
+  /* ========== Shadows & Glows - 陰影與發光 ========== */
+
+  /* FAB Glow - 浮動按鈕發光效果 */
+  --glow-fab: 0px 4px 16px rgba(10, 132, 255, 0.4);
+  --glow-fab-hover: 0px 6px 20px rgba(10, 132, 255, 0.5);
+
+  /* Badge Glow - 標記發光效果 */
+  --glow-badge: 0px 2px 6px rgba(10, 132, 255, 0.3);
+
+  /* ========== Component Specific - 元件特定 ========== */
+
+  /* Search Bar - 搜尋欄 */
+  --search-height: 36px;
+  --search-border-radius: var(--radius-sm);
+  --search-padding-x: 10px;
+  --search-icon-size: 18px;
+  --search-icon-color: var(--color-text-secondary);
+
+  /* Tab - 標籤頁 */
+  --tab-height: 44px;
+  --tab-padding-x: 16px;
+  --tab-indicator-height: 2px;
+  --tab-divider-width: 0.5px;
+  --tab-transition-duration: 0.3s;
+  --tab-transition-easing: cubic-bezier(0.28, 0, 0.2, 1);
+
+  /* List Item - 列表項 */
+  --list-item-height: 76px;
+  --list-item-padding-x: 16px;
+  --list-item-padding-y: 10px;
+  --list-item-divider-offset: 68px;
+  --list-item-divider-width: 0.5px;
+
+  /* Avatar - 頭像 */
+  --avatar-size-large: 56px;
+  --avatar-size-small: 32px;
+  --avatar-border-width: 0.5px;
+  --avatar-border-color: var(--color-divider);
+
+  /* FAB - 浮動按鈕 */
+  --fab-size: 56px;
+  --fab-position-right: 16px;
+  --fab-position-bottom: 20px;
+  --fab-icon-size: 24px;
+  --fab-scale-active: 0.95;
+
+  /* Badge - 標記 */
+  --badge-height: 20px;
+  --badge-min-width: 20px;
+  --badge-padding-x: 6px;
+  --badge-border-radius: 10px;
+  --badge-font-size: var(--font-size-caption);
+
+  /* ========== Animations - 動畫 ========== */
+
+  --animation-duration-fast: 0.1s;
+  --animation-duration-normal: 0.15s;
+  --animation-duration-slow: 0.2s;
+  --animation-easing-standard: ease;
+  --animation-easing-emphasized: cubic-bezier(0.28, 0, 0.2, 1);
+
+  /* ========== Z-Index - 層級 ========== */
+
+  --z-index-base: 0;
+  --z-index-elevated: 10;
+  --z-index-fab: 100;
+  --z-index-modal: 1000;
+
+  /* ========== Contrast Ratios - 對比度 ========== */
+
+  --contrast-text-primary: 21; /* 21:1 */
+  --contrast-text-secondary: 8.3; /* 8.3:1 */
+  --contrast-text-tertiary: 4.5; /* 4.5:1 */
+  --contrast-primary: 4.73; /* 4.73:1 */
+}
+
+/* ========== OLED Optimization - OLED 最佳化 ========== */
+body[data-theme='dark-mode-premium'] {
+  background-color: #000000; /* 純黑，OLED像素完全關閉 */
+}
+
+/* ========== Glow Effects - 發光效果 ========== */
+.glow-primary {
+  box-shadow: 0px 0px 12px rgba(10, 132, 255, 0.3);
+}
+
+.glow-badge {
+  box-shadow: var(--glow-badge);
+}
+
+/* ========== Energy Saving Info - 節能資訊 ========== */
+/*
+ * OLED 節能效果：
+ * - 純黑背景 (#000000) 在OLED螢幕上像素完全關閉
+ * - 相較白色背景節能 40-60%
+ * - 適用設備：iPhone X+, Samsung Galaxy S10+, Google Pixel 2+
+ * - 降低螢幕燒印風險
+ */

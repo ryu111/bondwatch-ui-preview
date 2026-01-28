@@ -1,0 +1,190 @@
+/**
+ * Soft Professional Design Tokens
+ * 柔和專業風格 - 設計代幣
+ *
+ * 設計理念: 溫和易讀、低對比度、舒適長時間使用
+ * 適用場景: 長時間工作環境、注重員工體驗的企業
+ * 版本: 1.0
+ * 建立日期: 2026-01-28
+ */
+
+[data-theme='soft-professional'] {
+  /* ========== Colors - 色彩系統 ========== */
+
+  /* Primary Colors - 主色 */
+  --color-primary: #6B8EAD;
+  --color-primary-light: #8FA8C2;
+  --color-primary-dark: #577394;
+
+  /* Secondary Colors - 輔助色 */
+  --color-secondary: #A58FAA;
+  --color-accent: #D4A574;
+
+  /* Background Colors - 背景色 */
+  --color-background: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F3F4F6;
+
+  /* Text Colors - 文字色 */
+  --color-text-primary: #3A4556;
+  --color-text-secondary: #6B7785;
+  --color-text-tertiary: #9CA6B2;
+
+  /* Divider - 分隔線 */
+  --color-divider: #E5E8EC;
+
+  /* Semantic Colors - 語意色 */
+  --color-success: #6FAD8A;
+  --color-warning: #D9A66C;
+  --color-error: #D47C7C;
+
+  /* Badge Colors - 標記色 */
+  --color-badge-bg: #D4A574;
+  --color-badge-text: #FFFFFF;
+
+  /* Hover & Active States - 互動狀態 */
+  --color-hover: #F9FAFB;
+  --color-active: #F0F2F4;
+
+  /* ========== Typography - 排版系統 ========== */
+
+  /* Font Families - 字體家族 */
+  --font-family-primary: 'Source Sans Pro', 'Noto Sans TC', -apple-system, 'Roboto', sans-serif;
+
+  /* Font Sizes - 字級 */
+  --font-size-title: 32px;
+  --font-size-heading: 16px;
+  --font-size-body: 14px;
+  --font-size-caption: 12px;
+  --font-size-tab: 15px;
+
+  /* Line Heights - 行高 */
+  --line-height-title: 40px;
+  --line-height-heading: 22px;
+  --line-height-body: 20px;
+  --line-height-caption: 18px;
+  --line-height-tab: 22px;
+
+  /* Font Weights - 字重 */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter Spacing - 字距 */
+  --letter-spacing-normal: 0px;
+
+  /* ========== Spacing - 間距系統 ========== */
+
+  --spacing-xs: 6px;
+  --spacing-sm: 8px;
+  --spacing-md: 14px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  /* ========== Border Radius - 圓角 ========== */
+
+  --radius-none: 0px;
+  --radius-xs: 1px;
+  --radius-sm: 11px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 26px;
+  --radius-2xl: 30px;
+  --radius-full: 50%;
+
+  /* ========== Shadows - 陰影 ========== */
+
+  /* Avatar Shadow - 頭像陰影 */
+  --shadow-avatar: 0px 2px 4px rgba(58, 69, 86, 0.06);
+
+  /* FAB Shadow - 浮動按鈕陰影 */
+  --shadow-fab:
+    0px 4px 12px rgba(212, 165, 116, 0.25),
+    0px 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow-fab-hover:
+    0px 6px 16px rgba(212, 165, 116, 0.35),
+    0px 2px 6px rgba(0, 0, 0, 0.08);
+
+  /* Badge Shadow - 標記陰影 */
+  --shadow-badge: 0px 2px 4px rgba(212, 165, 116, 0.2);
+
+  /* Group Avatar Shadow - 群組頭像陰影 */
+  --shadow-group-avatar: 0px 2px 4px rgba(165, 143, 170, 0.12);
+
+  /* Channel Avatar Shadow - 頻道頭像陰影 */
+  --shadow-channel-avatar: 0px 2px 4px rgba(107, 142, 173, 0.12);
+
+  /* ========== Component Specific - 元件特定 ========== */
+
+  /* Search Bar - 搜尋欄 */
+  --search-height: 46px;
+  --search-border-radius: var(--radius-md);
+  --search-padding-x: 16px;
+  --search-border-color: var(--color-divider);
+  --search-border-width: 1px;
+  --search-icon-size: 20px;
+  --search-icon-color: var(--color-text-tertiary);
+
+  /* Tab - 標籤頁 */
+  --tab-height: 50px;
+  --tab-padding-x: 24px;
+  --tab-indicator-height: 2px;
+  --tab-indicator-radius: var(--radius-xs);
+  --tab-indicator-width-extra: 16px;
+  --tab-transition: 0.3s ease-out;
+
+  /* List Item - 列表項 */
+  --list-item-height: 80px;
+  --list-item-padding-x: 16px;
+  --list-item-padding-y: 14px;
+  --list-item-divider-offset: 72px;
+
+  /* Avatar - 頭像 */
+  --avatar-size-large: 52px;
+  --avatar-size-small: 36px;
+  --avatar-border-width: 2px;
+  --avatar-border-color: var(--color-surface-2);
+
+  /* FAB - 浮動按鈕 */
+  --fab-size: 60px;
+  --fab-position-right: 16px;
+  --fab-position-bottom: 16px;
+  --fab-icon-size: 24px;
+
+  /* Badge - 標記 */
+  --badge-height: 22px;
+  --badge-min-width: 22px;
+  --badge-padding-x: 8px;
+  --badge-border-radius: 11px;
+  --badge-font-size: var(--font-size-caption);
+
+  /* ========== Animations - 動畫 ========== */
+
+  --animation-duration-fast: 0.2s;
+  --animation-duration-normal: 0.25s;
+  --animation-duration-slow: 0.3s;
+  --animation-easing-standard: ease;
+  --animation-easing-out: ease-out;
+
+  /* ========== Z-Index - 層級 ========== */
+
+  --z-index-base: 0;
+  --z-index-elevated: 10;
+  --z-index-fab: 100;
+  --z-index-modal: 1000;
+}
+
+/* ========== Dark Mode Adaptation - 深色模式適配 ========== */
+@media (prefers-color-scheme: dark) {
+  [data-theme='soft-professional'] {
+    /* 柔和深色模式色彩 */
+    --color-background: #2C3440;
+    --color-surface: #363F4D;
+    --color-surface-2: #4A5361;
+    --color-primary: #8FA8C2;
+    --color-text-primary: #E8EBF0;
+    --color-text-secondary: #B0B6C0;
+    --color-text-tertiary: #7B8290;
+    --color-divider: #4A5361;
+  }
+}

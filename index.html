@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-theme="classic-professional">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bondwatch UI Styles - Design Tokens Preview</title>
+  <link rel="stylesheet" href="src/styles/tokens/index.css">
+  <style>
+    /* ========== 頁面佈局 ========== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    /* ========== 風格選擇器 ========== */
+    .style-selector {
+      width: 100%;
+      max-width: 375px;
+      margin-bottom: 24px;
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    }
+
+    .style-selector h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 12px;
+    }
+
+    #theme-select {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 16px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      background: white;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+
+    #theme-select:hover {
+      border-color: #999;
+    }
+
+    #theme-select:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+
+    /* ========== 手機模擬框 ========== */
+    .phone-frame {
+      width: 375px;
+      height: 812px;
+      background: #000;
+      border-radius: 40px;
+      padding: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      position: relative;
+    }
+
+    .phone-frame::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 150px;
+      height: 28px;
+      background: #000;
+      border-radius: 0 0 16px 16px;
+      z-index: 10;
+    }
+
+    .app-container {
+      width: 100%;
+      height: 100%;
+      background: var(--color-background);
+      border-radius: 32px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ========== 頂部導航列 ========== */
+    .nav-bar {
+      height: var(--nav-height, 56px);
+      background: var(--color-surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 var(--spacing-lg, 16px);
+      border-bottom: 1px solid var(--color-divider);
+      margin-top: 32px;
+    }
+
+    .nav-title {
+      font-size: var(--font-size-title, 24px);
+      font-weight: var(--font-weight-bold, 700);
+      color: var(--color-text-primary);
+    }
+
+    .nav-avatar {
+      width: var(--nav-avatar-size, 40px);
+      height: var(--nav-avatar-size, 40px);
+      border-radius: var(--radius-full, 9999px);
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border: var(--avatar-border-width, 1px) solid var(--avatar-border-color, #E0E0E0);
+    }
+
+    /* ========== 搜尋欄 ========== */
+    .search-container {
+      padding: var(--spacing-lg, 16px);
+      background: var(--color-surface);
+    }
+
+    .search-bar {
+      height: var(--search-bar-height, 48px);
+      background: var(--color-background);
+      border: var(--search-bar-border-width, 1px) solid var(--search-bar-border-color, #E0E0E0);
+      border-radius: var(--search-bar-radius, 8px);
+      padding: 0 var(--search-bar-padding-x, 16px);
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-sm, 8px);
+      transition: all var(--transition-fast, 150ms) var(--easing-standard);
+    }
+
+    .search-bar:focus-within {
+      border-color: var(--search-bar-focus-border-color, #3949AB);
+      box-shadow: var(--shadow-search-focus, 0 2px 4px rgba(26, 35, 126, 0.12));
+    }
+
+    .search-icon {
+      width: 20px;
+      height: 20px;
+      color: var(--color-text-secondary);
+    }
+
+    .search-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      font-size: var(--font-size-search, 16px);
+      color: var(--color-text-primary);
+      outline: none;
+    }
+
+    .search-input::placeholder {
+      color: var(--color-text-tertiary);
+    }
+
+    /* ========== Tab 切換器 ========== */
+    .tabs-container {
+      display: flex;
+      background: var(--color-surface);
+      border-bottom: 1px solid var(--color-divider);
+    }
+
+    .tab {
+      flex: 1;
+      height: var(--tab-height, 48px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: var(--font-size-tab, 16px);
+      font-weight: var(--font-weight-medium, 500);
+      letter-spacing: var(--letter-spacing-tab, 0.15px);
+      color: var(--tab-inactive-color, #757575);
+      cursor: pointer;
+      position: relative;
+      transition: all var(--transition-fast, 150ms) var(--easing-standard);
+      user-select: none;
+    }
+
+    .tab:active {
+      background: var(--tab-pressed-bg, rgba(26, 35, 126, 0.04));
+    }
+
+    .tab.active {
+      color: var(--tab-active-color, #1A237E);
+    }
+
+    .tab.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: var(--tab-indicator-height, 3px);
+      background: var(--tab-indicator-color, #1A237E);
+    }
+
+    /* ========== 聊天列表 ========== */
+    .chat-list {
+      flex: 1;
+      overflow-y: auto;
+      background: var(--color-background);
+    }
+
+    .chat-item {
+      height: var(--list-item-height, 80px);
+      padding: var(--list-item-padding-y, 12px) var(--list-item-padding-x, 16px);
+      background: var(--color-surface);
+      display: flex;
+      align-items: center;
+      gap: var(--avatar-spacing, 12px);
+      cursor: pointer;
+      position: relative;
+      transition: background var(--transition-fast, 150ms) var(--easing-standard);
+    }
+
+    .chat-item:active {
+      background: var(--list-item-pressed-bg, rgba(26, 35, 126, 0.04));
+    }
+
+    .chat-item.pinned {
+      background: var(--list-item-pinned-bg, #F5F5F5);
+    }
+
+    .chat-item::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: var(--list-item-divider-offset, 72px);
+      right: 0;
+      height: var(--list-item-divider-width, 1px);
+      background: var(--color-divider);
+    }
+
+    .chat-item:last-child::after {
+      display: none;
+    }
+
+    .chat-avatar {
+      width: var(--avatar-size, 48px);
+      height: var(--avatar-size, 48px);
+      border-radius: var(--radius-full, 9999px);
+      border: var(--avatar-border-width, 1px) solid var(--avatar-border-color, #E0E0E0);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: var(--font-weight-semibold, 600);
+      color: white;
+    }
+
+    .chat-content {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-xs, 4px);
+    }
+
+    .chat-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--spacing-sm, 8px);
+    }
+
+    .chat-name {
+      font-size: var(--font-size-contact-name, 16px);
+      font-weight: var(--font-weight-semibold, 600);
+      line-height: var(--line-height-contact-name, 24px);
+      color: var(--color-text-primary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .chat-time {
+      font-size: var(--font-size-timestamp, 12px);
+      line-height: var(--line-height-timestamp, 16px);
+      color: var(--color-text-tertiary);
+      flex-shrink: 0;
+    }
+
+    .chat-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--spacing-sm, 8px);
+    }
+
+    .chat-preview {
+      font-size: var(--font-size-preview, 14px);
+      line-height: var(--line-height-preview, 20px);
+      color: var(--color-text-secondary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    .chat-badge {
+      min-width: var(--badge-min-width, 20px);
+      height: var(--badge-height, 20px);
+      padding: 0 var(--badge-padding-x, 6px);
+      background: var(--color-badge, #D32F2F);
+      color: var(--color-badge-text, #FFFFFF);
+      font-size: var(--font-size-badge, 12px);
+      line-height: var(--line-height-badge, 16px);
+      font-weight: var(--font-weight-medium, 500);
+      border-radius: var(--badge-radius, 10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* ========== FAB ========== */
+    .fab {
+      position: absolute;
+      right: var(--fab-position-right, 16px);
+      bottom: calc(var(--fab-position-bottom, 16px) + 12px);
+      width: var(--fab-size, 56px);
+      height: var(--fab-size, 56px);
+      background: var(--color-primary);
+      border-radius: var(--radius-full, 9999px);
+      box-shadow: var(--shadow-fab, 0 4px 8px rgba(0, 0, 0, 0.2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all var(--transition-normal, 250ms) var(--easing-standard);
+      z-index: var(--z-index-fab, 100);
+    }
+
+    .fab:active {
+      background: var(--fab-pressed-bg);
+      transform: scale(0.95);
+    }
+
+    .fab-icon {
+      width: var(--fab-icon-size, 24px);
+      height: var(--fab-icon-size, 24px);
+      color: white;
+    }
+
+    /* ========== 主題資訊顯示 ========== */
+    .theme-info {
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0, 0, 0, 0.6);
+      color: white;
+      padding: 4px 12px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 500;
+      z-index: 20;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- 風格選擇器 -->
+  <div class="style-selector">
+    <h2>🎨 選擇 UI 風格</h2>
+    <select id="theme-select">
+      <option value="classic-professional">01 Classic Professional</option>
+      <option value="modern-minimalist">02 Modern Minimalist</option>
+      <option value="financial-elite">03 Financial Elite</option>
+      <option value="tech-forward">04 Tech Forward</option>
+      <option value="soft-professional">05 Soft Professional</option>
+      <option value="dark-mode-premium">06 Dark Mode Premium</option>
+      <option value="corporate-clean">07 Corporate Clean</option>
+      <option value="elegant-contrast">08 Elegant Contrast</option>
+      <option value="nordic-simplicity">09 Nordic Simplicity</option>
+      <option value="securities-pro">10 Securities Pro</option>
+    </select>
+  </div>
+
+  <!-- 手機模擬框 -->
+  <div class="phone-frame">
+    <div class="theme-info" id="theme-info">Classic Professional</div>
+
+    <div class="app-container">
+      <!-- 頂部導航列 -->
+      <div class="nav-bar">
+        <h1 class="nav-title">Messages</h1>
+        <div class="nav-avatar"></div>
+      </div>
+
+      <!-- 搜尋欄 -->
+      <div class="search-container">
+        <div class="search-bar">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <input type="text" class="search-input" placeholder="Search messages">
+        </div>
+      </div>
+
+      <!-- Tab 切換器 -->
+      <div class="tabs-container">
+        <div class="tab active" data-tab="chats">Chats</div>
+        <div class="tab" data-tab="channels">Channels</div>
+      </div>
+
+      <!-- 聊天列表 -->
+      <div class="chat-list">
+        <!-- Chat Item 1 (Pinned) -->
+        <div class="chat-item pinned">
+          <div class="chat-avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">JD</div>
+          <div class="chat-content">
+            <div class="chat-header">
+              <div class="chat-name">John Doe</div>
+              <div class="chat-time">10:30 AM</div>
+            </div>
+            <div class="chat-footer">
+              <div class="chat-preview">Thanks for the update on AAPL position</div>
+              <div class="chat-badge">3</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Item 2 -->
+        <div class="chat-item">
+          <div class="chat-avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">SM</div>
+          <div class="chat-content">
+            <div class="chat-header">
+              <div class="chat-name">Sarah Miller</div>
+              <div class="chat-time">9:45 AM</div>
+            </div>
+            <div class="chat-footer">
+              <div class="chat-preview">Can you review the quarterly report?</div>
+              <div class="chat-badge">1</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Item 3 -->
+        <div class="chat-item">
+          <div class="chat-avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">TC</div>
+          <div class="chat-content">
+            <div class="chat-header">
+              <div class="chat-name">Trading Channel</div>
+              <div class="chat-time">Yesterday</div>
+            </div>
+            <div class="chat-footer">
+              <div class="chat-preview">Market close summary: S&P +0.5%</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Item 4 -->
+        <div class="chat-item">
+          <div class="chat-avatar" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">RC</div>
+          <div class="chat-content">
+            <div class="chat-header">
+              <div class="chat-name">Risk Committee</div>
+              <div class="chat-time">Monday</div>
+            </div>
+            <div class="chat-footer">
+              <div class="chat-preview">Meeting scheduled for next week</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Item 5 -->
+        <div class="chat-item">
+          <div class="chat-avatar" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">MW</div>
+          <div class="chat-content">
+            <div class="chat-header">
+              <div class="chat-name">Michael Wang</div>
+              <div class="chat-time">Sunday</div>
+            </div>
+            <div class="chat-footer">
+              <div class="chat-preview">Let's discuss the bond portfolio rebalancing</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAB (Floating Action Button) -->
+      <div class="fab">
+        <svg class="fab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12h14"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 主題名稱映射
+    const THEME_NAMES = {
+      'classic-professional': 'Classic Professional',
+      'modern-minimalist': 'Modern Minimalist',
+      'financial-elite': 'Financial Elite',
+      'tech-forward': 'Tech Forward',
+      'soft-professional': 'Soft Professional',
+      'dark-mode-premium': 'Dark Mode Premium',
+      'corporate-clean': 'Corporate Clean',
+      'elegant-contrast': 'Elegant Contrast',
+      'nordic-simplicity': 'Nordic Simplicity',
+      'securities-pro': 'Securities Pro'
+    };
+
+    // 主題切換處理
+    const themeSelect = document.getElementById('theme-select');
+    const themeInfo = document.getElementById('theme-info');
+    const html = document.documentElement;
+
+    themeSelect.addEventListener('change', (e) => {
+      const selectedTheme = e.target.value;
+      html.setAttribute('data-theme', selectedTheme);
+      themeInfo.textContent = THEME_NAMES[selectedTheme] || selectedTheme;
+
+      // 添加切換動畫
+      themeInfo.style.animation = 'none';
+      setTimeout(() => {
+        themeInfo.style.animation = 'fadeIn 0.3s ease-out';
+      }, 10);
+    });
+
+    // Tab 切換處理
+    const tabs = document.querySelectorAll('.tab');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+      });
+    });
+
+    // 聊天項目點擊處理
+    const chatItems = document.querySelectorAll('.chat-item');
+    chatItems.forEach(item => {
+      item.addEventListener('click', () => {
+        console.log('Chat item clicked');
+      });
+    });
+
+    // FAB 點擊處理
+    const fab = document.querySelector('.fab');
+    fab.addEventListener('click', () => {
+      console.log('New message FAB clicked');
+    });
+
+    // 添加淡入動畫
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateX(-50%) scale(0.9);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(-50%) scale(1);
+        }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+</html>
